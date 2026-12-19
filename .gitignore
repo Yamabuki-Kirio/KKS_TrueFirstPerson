@@ -1,0 +1,18 @@
+# Build outputs
+bin/
+obj/
+release/
+
+# IDE & local config
+.vs/
+*.user
+Directory.Build.props.user
+
+# Binaries & archives
+*.dll
+*.pdb
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db

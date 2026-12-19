@@ -1,0 +1,6 @@
+<Project>
+  <PropertyGroup>
+    <!-- Copy this file to Directory.Build.props.user and set your Koikatsu Sunshine install folder -->
+    <GameDir>C:\Illusion\KoikatsuSunshine</GameDir>
+  </PropertyGroup>
+</Project>
