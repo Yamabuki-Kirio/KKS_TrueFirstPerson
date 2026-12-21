@@ -3,7 +3,7 @@
 [![Release](https://img.shields.io/github/v/release/Yamabuki-Kirio/KKS_TrueFirstPerson?style=flat-square)](https://github.com/Yamabuki-Kirio/KKS_TrueFirstPerson/releases)
 [![Game](https://img.shields.io/badge/Game-Koikatsu%20Sunshine-ff69b4?style=flat-square)](#requirements--运行依赖)
 [![BepInEx](https://img.shields.io/badge/BepInEx-5.x-blue?style=flat-square)](#requirements--运行依赖)
-[![License](https://img.shields.io/github/license/Yamabuki-Kirio/KKS_TrueFirstPerson?style=flat-square)](LICENSE)
+[![License](https://img.shields.io/badge/license-MITNC--1.0-blue?style=flat-square)](LICENSE)
 
 A **True First Person (POV)** BepInEx 5 plugin for **Koikatsu Sunshine** (**H-Scene** & **CharaStudio**), focused on anti-motion-sickness horizon stabilization, shadow-preserving head hiding with full body visibility, partner eye contact, and gaze-center auto-focus depth of field.
 
@@ -118,6 +118,8 @@ Requires **.NET SDK** (`.NET Framework 4.8` targeting pack / reference assemblie
 - Built for **Koikatsu Sunshine** (`Unity 2019.4.9`, `BepInEx 5.4.21`, `0Harmony 2.9`).
 - Scoped strictly to **H-Scene** and **CharaStudio** (does not alter roaming map `ActionScene`).
 
-## License / 开源协议
+## License / 许可协议
 
-[MIT License](LICENSE) © 2026 Yamabuki-Kirio
+[MITNC-1.0](LICENSE) © 2026 Yamabuki-Kirio
+
+本许可仅适用于 Yamabuki-Kirio 有权授权的原创代码。第三方代码、素材、模型及其他贡献者的内容仍按各自原有条款处理。
